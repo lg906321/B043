@@ -1,0 +1,23 @@
+{
+  "title": "全服登录奖励",
+  "content": "亲爱的玩家，感谢您一直以来的支持！这是您的每日登录奖励，请及时领取。祝您游戏愉快！",
+  "sender": "系统管理员",
+  "attachments": [
+    {
+      "type": "gold",
+      "name": "金币",
+      "count": 1000
+    },
+    {
+      "type": "diamond",
+      "name": "钻石",
+      "count": 100
+    },
+    {
+      "type": "exp",
+      "name": "经验值",
+      "count": 500
+    }
+  ],
+  "expireDays": 7
+}
